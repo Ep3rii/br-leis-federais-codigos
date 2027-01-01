@@ -1,3 +1,15 @@
 titulo = "Leis Federais e Códigos do Brasil"
 resumo = "Constituição, códigos e principais leis federais, com texto completo em Markdown e um artigo por linha em JSONL."
 organizar = true
+
+[nomes]
+administrativo = "Administrativo"
+civil = "Civil"
+constitucional = "Constitucional"
+digital = "Digital"
+eleitoral = "Eleitoral"
+empresarial = "Empresarial"
+penal = "Penal"
+social-ambiental = "Social e ambiental"
+trabalho-previdencia = "Trabalho e previdência"
+tributario-financeiro = "Tributário e financeiro"
