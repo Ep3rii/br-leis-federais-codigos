@@ -7,6 +7,7 @@ tema = "trabalho-previdencia"
 url_oficial = "https://legis.senado.leg.br/dadosabertos/legislacao/del/5452/1943.json"
 trecho_identificador = "5.452"
 formato = "dados_abertos_senado"
+inicio_do_corpo = "CONSOLIDAÇÃO DAS LEIS DO TRABALHO"
 
 [[norma]]
 id = "lei-beneficios-previdencia"
