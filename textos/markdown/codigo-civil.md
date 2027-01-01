@@ -8,9 +8,9 @@ data_ato: "2002-01-10"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/552282/publicacao/34620807"
 coletado_em: "2027-01-01"
-artigos: 2030
+trechos_jsonl: 2051
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "6b99429fe2c1e95b9b2c1d6b9a91203d6a2f54c244e798f332e2998c9086b8f5"
+sha256_conteudo: "189d2cf91e23e132bbefb2572a221c04caa91f40dcecf0eaba45025a31aab7dc"
 ---
 
 # Código Civil

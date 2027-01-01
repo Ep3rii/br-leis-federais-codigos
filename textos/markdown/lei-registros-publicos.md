@@ -8,9 +8,9 @@ data_ato: "1973-12-31"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/547891/publicacao/34619429"
 coletado_em: "2027-01-01"
-artigos: 315
+trechos_jsonl: 322
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "609e46bb73dcde7ce8653c01c1edf3d15792cc36c5b2dec81ce4c6bebefa38e4"
+sha256_conteudo: "301fc1031e167322bca307f1a071bf0462f712663f87338f2894a1a7f99d69c2"
 ---
 
 # Lei de Registros Públicos

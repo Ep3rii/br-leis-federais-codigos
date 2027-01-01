@@ -8,9 +8,9 @@ data_ato: null
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/579494/publicacao/16434817"
 coletado_em: "2027-01-01"
-artigos: 283
+trechos_jsonl: 301
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "1f07bebd0c88be8b8f06463798a76c52fe1698fed691f4171446a18a8399df76"
+sha256_conteudo: "62a2931dce3e0101c149f5b751d04fd63bfb7ad099c254742c86217d196e5828"
 ---
 
 # Constituição da República Federativa do Brasil de 1988

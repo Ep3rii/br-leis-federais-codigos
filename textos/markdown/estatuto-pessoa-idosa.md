@@ -8,9 +8,9 @@ data_ato: "2003-10-01"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/552617/publicacao/34620865"
 coletado_em: "2027-01-01"
-artigos: 119
+trechos_jsonl: 123
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "feb0d381fbbf1ebad45ce018c27d1fc4cedf241758addab51feaa661763ceefb"
+sha256_conteudo: "c1d4c208078b74ae9805d16f2adb99f29452a4021d79e4dd674c340ed41d1116"
 ---
 
 # Estatuto da Pessoa Idosa

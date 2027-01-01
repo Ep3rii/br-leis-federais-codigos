@@ -8,9 +8,9 @@ data_ato: "2015-07-06"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/584958/publicacao/34619049"
 coletado_em: "2027-01-01"
-artigos: 131
+trechos_jsonl: 133
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "a39d5acd6fbb6be83a3ae629f714dd2bcbd1b8d342677c8dda3d73a10230ec02"
+sha256_conteudo: "64c80cf085a1a6327748175e69e835b4e2e4d8de2fe675079ab24978c24d3545"
 ---
 
 # Estatuto da Pessoa com Deficiência

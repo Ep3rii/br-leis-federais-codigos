@@ -8,9 +8,9 @@ data_ato: "1984-07-11"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/549086/publicacao/34619809"
 coletado_em: "2027-01-01"
-artigos: 219
+trechos_jsonl: 225
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "026dee0d285aebb7fd5f77e66448740ecb17e20c71f068185d1bf77223a438cd"
+sha256_conteudo: "c22ef8a37293f5ecf4163f5c20517410ecb015046f152f456d6cc0dbd9160f81"
 ---
 
 # Lei de Execução Penal

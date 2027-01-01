@@ -8,9 +8,9 @@ data_ato: "1942-09-04"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/529744/publicacao/34620738"
 coletado_em: "2027-01-01"
-artigos: 30
+trechos_jsonl: 31
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "886a4773213e6bbc64c440c9e640b70f5366a964d7520e77742ce00be24a57fe"
+sha256_conteudo: "e9de4bf7cf816b9a199ca32daafff6983e30180644da749f8a625a643c68e500"
 ---
 
 # Lei de Introdução às Normas do Direito Brasileiro (LINDB)

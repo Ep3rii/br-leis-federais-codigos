@@ -8,9 +8,9 @@ data_ato: "2012-05-25"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/589574/publicacao/34619111"
 coletado_em: "2027-01-01"
-artigos: 91
+trechos_jsonl: 97
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "5a953859f01c7cc0cc63ac8fecbe6f25fb4e3825ecbbb6389015a2edca122670"
+sha256_conteudo: "1c475df52a04ecd6f87b005f7dcfaa2b140235f0ff412fee3b5ed3ee0abc42a8"
 ---
 
 # Código Florestal

@@ -8,9 +8,9 @@ data_ato: "2014-04-23"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/584776/publicacao/34619030"
 coletado_em: "2027-01-01"
-artigos: 32
+trechos_jsonl: 33
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "bc633567411f4113b677eafd277769e825804c9144b0715cb1be535f280cbad4"
+sha256_conteudo: "47ddc95063b14618660b39288b14b5255b5d9de43dd3973d2b7f67ce7139ae1c"
 ---
 
 # Marco Civil da Internet

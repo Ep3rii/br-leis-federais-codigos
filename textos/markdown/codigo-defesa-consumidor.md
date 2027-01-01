@@ -8,9 +8,9 @@ data_ato: "1990-09-11"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/549954/publicacao/34619932"
 coletado_em: "2027-01-01"
-artigos: 131
+trechos_jsonl: 134
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "df035dbdfb75ee67b6c28169b6ec8d73cbda226d2a93347dfc098eeb2d90449a"
+sha256_conteudo: "af3289eed3f1e096c212f771e7ce25f8156c6ca671929b768b28c23a728788bd"
 ---
 
 # Código de Defesa do Consumidor

@@ -8,9 +8,9 @@ data_ato: "2018-08-14"
 versao_texto: "compilada"
 fonte: "https://normas.leg.br/api/public/normas?tipo_documento=maior-detalhe&urn=urn:lex:br:federal:lei:2018-08-14;13709"
 coletado_em: "2027-01-01"
-artigos: 80
+trechos_jsonl: 82
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "96e2f1f650a1a17ed3b8d9b870f056bfb84347670f2304ca531a8d13a25e9211"
+sha256_conteudo: "3f3c9fccd36dce4d111cee58b2d81d6d7366b5893c0efdee1f9565f259fb3309"
 ---
 
 # Lei Geral de Proteção de Dados Pessoais (LGPD)

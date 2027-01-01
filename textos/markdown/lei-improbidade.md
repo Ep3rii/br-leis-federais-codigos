@@ -8,9 +8,9 @@ data_ato: "1992-06-02"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/550305/publicacao/34619978"
 coletado_em: "2027-01-01"
-artigos: 32
+trechos_jsonl: 36
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "35ab4e766f54843a0228be5f25f06693068847d664977c6c2e90aa506615fe24"
+sha256_conteudo: "8b092ae53e26e09f72471c33de0e86cd97318d7523ac9da719fed9c09ff0f716"
 ---
 
 # Lei de Improbidade Administrativa

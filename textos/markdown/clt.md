@@ -8,9 +8,9 @@ data_ato: "1943-05-01"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/530547/publicacao/37353698"
 coletado_em: "2027-01-01"
-artigos: 937
+trechos_jsonl: 1016
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "7333535516eef3fee0b30e7d8e571609c01636b759486776befda3c44e86d6e5"
+sha256_conteudo: "02dce81dc768815cc32787eab8b1f1f9c003ad3295d3d9bbfe1e53462be6d0e4"
 ---
 
 # Consolidação das Leis do Trabalho (CLT)

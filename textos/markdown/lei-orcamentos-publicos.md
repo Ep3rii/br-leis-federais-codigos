@@ -8,9 +8,9 @@ data_ato: "1964-03-17"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/546169/publicacao/34620275"
 coletado_em: "2027-01-01"
-artigos: 116
+trechos_jsonl: 118
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "a1560b7c05bc12252f7f298e8638314d46dcbf61f7dd407d4d6060e405d83ed4"
+sha256_conteudo: "75c9d9821d351ad3805f42de1715f5bbfa9229558f6e00152557a0ebe04c1741"
 ---
 
 # Normas gerais de orçamento público

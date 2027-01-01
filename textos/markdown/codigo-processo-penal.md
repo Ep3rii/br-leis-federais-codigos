@@ -8,9 +8,9 @@ data_ato: "1941-10-03"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/528776/publicacao/34620736"
 coletado_em: "2027-01-01"
-artigos: 828
+trechos_jsonl: 867
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "3e90bfa457528ec30335448d3a9caae12ff18c47e6d758b7a209c069d8429d3c"
+sha256_conteudo: "49de4b91b8faf4c215faf34813da05d4730b6c8a7ccaa1db80cfe8dde3466823"
 ---
 
 # Código de Processo Penal

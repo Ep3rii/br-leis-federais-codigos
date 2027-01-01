@@ -8,9 +8,9 @@ data_ato: "1969-10-21"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/524625/publicacao/34620431"
 coletado_em: "2027-01-01"
-artigos: 412
+trechos_jsonl: 494
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "b1460301ee730ecd6d00234c6388aeae48050fbe752c235c1bfdd173bc736808"
+sha256_conteudo: "8b3d87bc5e446a7d0b8a3219cda7332f7a8421da913646635410548ef08518c1"
 ---
 
 # Código Penal Militar

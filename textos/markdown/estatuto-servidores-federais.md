@@ -8,9 +8,9 @@ data_ato: "1990-12-11"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/549988/publicacao/34619938"
 coletado_em: "2027-01-01"
-artigos: 263
+trechos_jsonl: 269
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "25cf0d36d033b609633ae2368ac7f3e6b359a01da7ef9ca3a6f5eb7745645118"
+sha256_conteudo: "9699d41ce3595bd3ed96dfaaa1890970f58cd5f471a27ea39b593175facad6db"
 ---
 
 # Regime jurídico dos servidores públicos federais

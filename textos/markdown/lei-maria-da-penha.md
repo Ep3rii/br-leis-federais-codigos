@@ -8,9 +8,9 @@ data_ato: "2006-08-07"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/572125/publicacao/34620955"
 coletado_em: "2027-01-01"
-artigos: 57
+trechos_jsonl: 60
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "270bd0944d6da86a7d62b4c533df3ea9d748c81a89c9702c1f2a6a4d34dbaec0"
+sha256_conteudo: "116f81f80ac0f9b33666c1c06c60821a269eae77bf1a8304619b510bbca1fadb"
 ---
 
 # Lei Maria da Penha

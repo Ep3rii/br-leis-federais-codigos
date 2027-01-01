@@ -8,9 +8,9 @@ data_ato: "1998-02-19"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/551486/publicacao/34619708"
 coletado_em: "2027-01-01"
-artigos: 123
+trechos_jsonl: 124
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "9bfed5b5f00d6219eedabadeec269a1384f0a5c08a5ca4bcc985b320f89ee1c5"
+sha256_conteudo: "6383c26c3622949560dcd6e50fd33a8bf285e5d8bf6aacbd24931cf2d2bff77d"
 ---
 
 # Lei de Direitos Autorais

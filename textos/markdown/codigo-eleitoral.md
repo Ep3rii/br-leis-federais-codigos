@@ -8,9 +8,9 @@ data_ato: "1965-07-15"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/546590/publicacao/34619345"
 coletado_em: "2027-01-01"
-artigos: 382
+trechos_jsonl: 384
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "e1d7ec99ff63e01de134022636fe8129276fcacdb8e1cbd3e18b7baccb511067"
+sha256_conteudo: "53a91c2b5740af41572fd3c4d22ae1f20afea841e8cf6e24dac53c0eec56a828"
 ---
 
 # Código Eleitoral

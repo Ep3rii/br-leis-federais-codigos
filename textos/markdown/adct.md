@@ -8,9 +8,9 @@ data_ato: null
 versao_texto: "compilada"
 fonte: "https://normas.leg.br/api/public/normas?tipo_documento=maior-detalhe&urn=urn:lex:br:federal:ato.disposicoes.constitucionais.transitorias:1988-10-05;1988"
 coletado_em: "2027-01-01"
-artigos: 151
+trechos_jsonl: 157
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "c861719aaf46e1e75d7d19360d6ff17b6e3e2fee9f8c480ca9cebe6e01ed8359"
+sha256_conteudo: "6815d83d37e251a1e1a9c766b81d77132a82dba5896c60a4876479403cc8e8f2"
 ---
 
 # Ato das Disposições Constitucionais Transitórias (ADCT)

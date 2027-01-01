@@ -8,9 +8,9 @@ data_ato: "2015-03-16"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/584917/publicacao/34619046"
 coletado_em: "2027-01-01"
-artigos: 1073
+trechos_jsonl: 1088
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "46bd9c394fd7a9ba279a6e777d78966df1492f80611e1edfc593823e11a4485b"
+sha256_conteudo: "bf1fc0ffe73993d514d5d89e5293b88b36e11378582c0caa8f3aca40caeb58cb"
 ---
 
 # Código de Processo Civil

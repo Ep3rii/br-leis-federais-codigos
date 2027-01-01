@@ -8,9 +8,9 @@ data_ato: "1998-02-26"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/572850/publicacao/34621007"
 coletado_em: "2027-01-01"
-artigos: 20
+trechos_jsonl: 21
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "d4316d606412173a2d9344013508507e085e4805a5936afcccc94fda18b2b611"
+sha256_conteudo: "7f64e0eaa4f9438ac86a5a5439ce32419fa3f80ab61951425837ef0d7bbdf36a"
 ---
 
 # Elaboração e consolidação das leis

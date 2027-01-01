@@ -8,9 +8,9 @@ data_ato: "2011-11-18"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/584383/publicacao/34951398"
 coletado_em: "2027-01-01"
-artigos: 47
+trechos_jsonl: 48
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "35095dc690818056032f45949443f7eeb45b49cea9f0ef0c038248b4128d2da1"
+sha256_conteudo: "63fac538e63d7dade89763aeb2fd0ba13049fb01e656fd2b74528f10bc7cbf11"
 ---
 
 # Lei de Acesso à Informação

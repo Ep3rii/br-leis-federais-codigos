@@ -8,9 +8,9 @@ data_ato: "2006-08-23"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/572128/publicacao/34620956"
 coletado_em: "2027-01-01"
-artigos: 100
+trechos_jsonl: 125
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "b477056b00263151e196092a83e00ee94e400b12e5b0b3744fd7e9b942a8b867"
+sha256_conteudo: "69a26d9f850d4101ed5612e8c11b30eb9e04e24e4201f71e13e80b37e11d0bef"
 ---
 
 # Lei de Drogas

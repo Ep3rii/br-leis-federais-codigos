@@ -8,9 +8,9 @@ data_ato: "2021-04-01"
 versao_texto: "compilada"
 fonte: "https://normas.leg.br/api/public/normas?tipo_documento=maior-detalhe&urn=urn:lex:br:federal:lei:2021-04-01;14133"
 coletado_em: "2027-01-01"
-artigos: 195
+trechos_jsonl: 201
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "bb6bb84ace2a3fd06844ba7530e73c7794c962d6b3ff85faef390cfc70cdee12"
+sha256_conteudo: "26abb2682176147dec912dc071a30240316a47348785a25f1eb3674bddd50b94"
 ---
 
 # Lei de Licitações e Contratos Administrativos

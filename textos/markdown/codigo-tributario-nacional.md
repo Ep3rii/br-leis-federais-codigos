@@ -8,9 +8,9 @@ data_ato: "1966-10-25"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/547034/publicacao/34620375"
 coletado_em: "2027-01-01"
-artigos: 224
+trechos_jsonl: 234
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "697648c3c3c27901c8d2c63dd5cc1077a7532851f44654658f773f1125ece96f"
+sha256_conteudo: "fa4ba7224b2a5f36bbb44698d1beb5fbe3574ee1706c24bb5cdb22ac38ebe81d"
 ---
 
 # Código Tributário Nacional

@@ -8,9 +8,9 @@ data_ato: "1995-09-26"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/550975/publicacao/34619631"
 coletado_em: "2027-01-01"
-artigos: 99
+trechos_jsonl: 101
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "c461df520515b2699fdcc45b54734a2d676c1e95d8442bbf8295b7858ade78c7"
+sha256_conteudo: "58a7a06a8228070ffff7adec37c317d0d55cafa42d6a239d9cf222ccef46c9ec"
 ---
 
 # Lei dos Juizados Especiais

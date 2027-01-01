@@ -8,9 +8,9 @@ data_ato: "1990-07-13"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/549945/publicacao/34619929"
 coletado_em: "2027-01-01"
-artigos: 330
+trechos_jsonl: 338
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "866b5c18ee998b2d18daecf2e3e187a9977e2565995ce0e76f0376a3e897f48b"
+sha256_conteudo: "a023ee24dec1327d0d05cedd21b1e5eba85c4acad6c66f57ef08912d0ff656c0"
 ---
 
 # Estatuto da Criança e do Adolescente

@@ -8,9 +8,9 @@ data_ato: "1990-09-19"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/549956/publicacao/34619933"
 coletado_em: "2027-01-01"
-artigos: 93
+trechos_jsonl: 102
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "eeed279e12beac823bd4a88fb92b06534970e7b3af357dba0bbe5949c2529a40"
+sha256_conteudo: "f13e04eb715d6614ffa757e245beb4344ebd0724e388b37efad4534d7dfe7e06"
 ---
 
 # Lei Orgânica da Saúde (SUS)

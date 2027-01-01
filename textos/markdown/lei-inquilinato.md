@@ -8,9 +8,9 @@ data_ato: "1991-10-18"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/550121/publicacao/34619996"
 coletado_em: "2027-01-01"
-artigos: 91
+trechos_jsonl: 92
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "13603656cbf894d98f39627a3e06e3ecb75ba4a3c349739c3b3995859d5d339f"
+sha256_conteudo: "4afa3ebef72135040514108527d7574088d2fb64cfa50339dee4272747fef001"
 ---
 
 # Lei do Inquilinato

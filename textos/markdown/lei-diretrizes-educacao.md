@@ -8,9 +8,9 @@ data_ato: "1996-12-20"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/551270/publicacao/34619663"
 coletado_em: "2027-01-01"
-artigos: 121
+trechos_jsonl: 126
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "33fb7f8eda2cedb414a6760024dc89100772b8e4c1f4d35aefb941014de1213b"
+sha256_conteudo: "8f4d835daf9cf1dfe302bf2880c7273650c8385242b4e2635651a913afd15e80"
 ---
 
 # Lei de Diretrizes e Bases da Educação Nacional

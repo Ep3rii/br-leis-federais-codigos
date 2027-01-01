@@ -8,9 +8,9 @@ data_ato: "2009-08-07"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/580239/publicacao/34618969"
 coletado_em: "2027-01-01"
-artigos: 29
+trechos_jsonl: 30
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "907d7c3160098cddf3c99b35b1925e2fc6e60ce534252284b4b4ff43d58827ff"
+sha256_conteudo: "f4a7672aa89012d3f2bb1de5aa1b63421f00b42de00bb4b0c9bcac132d316739"
 ---
 
 # Lei do Mandado de Segurança

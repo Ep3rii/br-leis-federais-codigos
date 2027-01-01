@@ -8,9 +8,9 @@ data_ato: "1976-12-15"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/548280/publicacao/34619484"
 coletado_em: "2027-01-01"
-artigos: 314
+trechos_jsonl: 363
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "44724dbb439e2ebc3b52ea229cbcde477b2e75615bd99965088a020bfcffe201"
+sha256_conteudo: "fae248b43d6e61645a4cdfa33064b5fde9c4f865f79fe9a5689182770499a980"
 ---
 
 # Lei das Sociedades por Ações

@@ -8,9 +8,9 @@ data_ato: "2000-05-04"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/572856/publicacao/34621009"
 coletado_em: "2027-01-01"
-artigos: 83
+trechos_jsonl: 84
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "90b96bb0621bdeb7d22b6d7f0cf1a924628ac8e1d6e277529024a5dac931a62b"
+sha256_conteudo: "bdf7754a3e970c4cf3a538d3dd1c0842df0ec63777a869d8da8725dba8c5fcfc"
 ---
 
 # Lei de Responsabilidade Fiscal

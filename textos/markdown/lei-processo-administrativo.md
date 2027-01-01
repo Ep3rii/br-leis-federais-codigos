@@ -8,9 +8,9 @@ data_ato: "1999-01-29"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/551660/publicacao/34619742"
 coletado_em: "2027-01-01"
-artigos: 80
+trechos_jsonl: 82
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "33864494011f6585a5bd7289b6ad5d5dd2a868f537ad02af9239e8f6bdff36af"
+sha256_conteudo: "930ff9d3d2d4430b04ffe1eae4d5d60564831651d31ae39b91b135755a4d3017"
 ---
 
 # Lei do Processo Administrativo Federal

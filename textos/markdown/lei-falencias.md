@@ -8,9 +8,9 @@ data_ato: "2005-02-09"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/570550/publicacao/34620930"
 coletado_em: "2027-01-01"
-artigos: 261
+trechos_jsonl: 273
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "e5f678f4ad7e5f780e6b80bfad4ea190ce05a3819a915988638a2731db7c7cf6"
+sha256_conteudo: "fb12fff449f2776f63c9490db116f674f1609bda7e535d1e215643764b6dd85e"
 ---
 
 # Lei de Falências e Recuperação de Empresas

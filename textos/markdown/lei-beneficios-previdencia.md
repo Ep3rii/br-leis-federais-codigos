@@ -8,9 +8,9 @@ data_ato: "1991-07-24"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/550089/publicacao/34619956"
 coletado_em: "2027-01-01"
-artigos: 191
+trechos_jsonl: 196
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "fc7ddfae4d9971405ed70c85a3c9dd9bdf1df9175d40b7f98dbf9bae4e9c9f09"
+sha256_conteudo: "fd4abb04b178cbbaf378f3d1606f9113458645ad69597f77647002e9fe9b9274"
 ---
 
 # Lei de Benefícios da Previdência Social

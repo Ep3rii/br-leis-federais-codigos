@@ -8,9 +8,9 @@ data_ato: "1997-09-23"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/551379/publicacao/34619690"
 coletado_em: "2027-01-01"
-artigos: 392
+trechos_jsonl: 404
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "aacb155978cc9165a5b5f529db27907667fd0ab5f5e9647d7be2fe645dd33248"
+sha256_conteudo: "1fdf7c6c937dfbf953011ddd44db3d9ebfce0eff9d29a60be8605d9642c07e29"
 ---
 
 # Código de Trânsito Brasileiro
