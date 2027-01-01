@@ -1,0 +1,72 @@
+# Leis Federais e Códigos do Brasil
+
+> Constituição, códigos e principais leis federais, com texto completo em Markdown e um artigo por linha em JSONL.
+
+## administrativo
+
+- [Lei de Licitações e Contratos Administrativos](textos/markdown/lei-licitacoes.md): Lei nº 14.133/2021
+- [Regime jurídico dos servidores públicos federais](textos/markdown/estatuto-servidores-federais.md): Lei nº 8.112/1990
+- [Lei do Processo Administrativo Federal](textos/markdown/lei-processo-administrativo.md): Lei nº 9.784/1999
+- [Lei de Improbidade Administrativa](textos/markdown/lei-improbidade.md): Lei nº 8.429/1992
+- [Lei de Acesso à Informação](textos/markdown/lei-acesso-informacao.md): Lei nº 12.527/2011
+
+## civil
+
+- [Código Civil](textos/markdown/codigo-civil.md): Lei nº 10.406/2002
+- [Código de Processo Civil](textos/markdown/codigo-processo-civil.md): Lei nº 13.105/2015
+- [Código de Defesa do Consumidor](textos/markdown/codigo-defesa-consumidor.md): Lei nº 8.078/1990
+- [Lei do Inquilinato](textos/markdown/lei-inquilinato.md): Lei nº 8.245/1991
+- [Lei de Registros Públicos](textos/markdown/lei-registros-publicos.md): Lei nº 6.015/1973
+- [Lei dos Juizados Especiais](textos/markdown/lei-juizados-especiais.md): Lei nº 9.099/1995
+- [Lei de Direitos Autorais](textos/markdown/lei-direitos-autorais.md): Lei nº 9.610/1998
+
+## constitucional
+
+- [Constituição da República Federativa do Brasil de 1988](textos/markdown/constituicao-federal.md): Constituição Federal de 1988
+- [Lei de Introdução às Normas do Direito Brasileiro (LINDB)](textos/markdown/lei-introducao-normas.md): Decreto-Lei nº 4.657/1942
+- [Elaboração e consolidação das leis](textos/markdown/lei-elaboracao-leis.md): Lei Complementar nº 95/1998
+- [Lei do Mandado de Segurança](textos/markdown/lei-mandado-seguranca.md): Lei nº 12.016/2009
+
+## digital
+
+- [Lei Geral de Proteção de Dados Pessoais (LGPD)](textos/markdown/lgpd.md): Lei nº 13.709/2018
+- [Marco Civil da Internet](textos/markdown/marco-civil-internet.md): Lei nº 12.965/2014
+
+## eleitoral
+
+- [Código Eleitoral](textos/markdown/codigo-eleitoral.md): Lei nº 4.737/1965
+
+## empresarial
+
+- [Lei das Sociedades por Ações](textos/markdown/lei-sociedades-anonimas.md): Lei nº 6.404/1976
+- [Lei de Falências e Recuperação de Empresas](textos/markdown/lei-falencias.md): Lei nº 11.101/2005
+
+## penal
+
+- [Código Penal](textos/markdown/codigo-penal.md): Decreto-Lei nº 2.848/1940
+- [Código de Processo Penal](textos/markdown/codigo-processo-penal.md): Decreto-Lei nº 3.689/1941
+- [Código Penal Militar](textos/markdown/codigo-penal-militar.md): Decreto-Lei nº 1.001/1969
+- [Lei de Execução Penal](textos/markdown/lei-execucao-penal.md): Lei nº 7.210/1984
+- [Lei de Drogas](textos/markdown/lei-drogas.md): Lei nº 11.343/2006
+- [Lei Maria da Penha](textos/markdown/lei-maria-da-penha.md): Lei nº 11.340/2006
+
+## social-ambiental
+
+- [Estatuto da Criança e do Adolescente](textos/markdown/estatuto-crianca-adolescente.md): Lei nº 8.069/1990
+- [Estatuto da Pessoa Idosa](textos/markdown/estatuto-pessoa-idosa.md): Lei nº 10.741/2003
+- [Estatuto da Pessoa com Deficiência](textos/markdown/estatuto-pessoa-deficiencia.md): Lei nº 13.146/2015
+- [Lei de Diretrizes e Bases da Educação Nacional](textos/markdown/lei-diretrizes-educacao.md): Lei nº 9.394/1996
+- [Lei Orgânica da Saúde (SUS)](textos/markdown/lei-organica-saude.md): Lei nº 8.080/1990
+- [Código Florestal](textos/markdown/codigo-florestal.md): Lei nº 12.651/2012
+- [Código de Trânsito Brasileiro](textos/markdown/codigo-transito.md): Lei nº 9.503/1997
+
+## trabalho-previdencia
+
+- [Consolidação das Leis do Trabalho (CLT)](textos/markdown/clt.md): Decreto-Lei nº 5.452/1943
+- [Lei de Benefícios da Previdência Social](textos/markdown/lei-beneficios-previdencia.md): Lei nº 8.213/1991
+
+## tributario-financeiro
+
+- [Código Tributário Nacional](textos/markdown/codigo-tributario-nacional.md): Lei nº 5.172/1966
+- [Lei de Responsabilidade Fiscal](textos/markdown/lei-responsabilidade-fiscal.md): Lei Complementar nº 101/2000
+- [Normas gerais de orçamento público](textos/markdown/lei-orcamentos-publicos.md): Lei nº 4.320/1964
