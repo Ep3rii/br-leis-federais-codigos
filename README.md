@@ -43,7 +43,7 @@ Para incluir uma norma, acrescente uma ficha em `catalogo/` e envie. Os campos e
 
 ## Limites
 
-O acervo cobre as normas mais usadas, não toda a legislação federal. Medidas provisórias e decretos avulsos não entram; use as fontes acima.
+O acervo cobre as normas mais usadas, não toda a legislação federal. Os textos vêm dos dados abertos do Congresso Nacional, porque o site do Planalto recusa programas automáticos. Medidas provisórias e decretos avulsos não entram; use as fontes oficiais, listadas abaixo.
 
 A conversão é automática e pode conter erros. Estes textos não substituem a publicação oficial.
 
