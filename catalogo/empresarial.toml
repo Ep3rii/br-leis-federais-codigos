@@ -1,0 +1,17 @@
+[[norma]]
+id = "lei-sociedades-anonimas"
+titulo = "Lei das Sociedades por Ações"
+especie = "lei"
+identificador = "Lei nº 6.404/1976"
+tema = "empresarial"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/leis/l6404compilada.htm"
+trecho_identificador = "6.404"
+
+[[norma]]
+id = "lei-falencias"
+titulo = "Lei de Falências e Recuperação de Empresas"
+especie = "lei"
+identificador = "Lei nº 11.101/2005"
+tema = "empresarial"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11101.htm"
+trecho_identificador = "11.101"

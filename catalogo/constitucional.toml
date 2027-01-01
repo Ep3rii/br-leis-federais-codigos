@@ -1,0 +1,35 @@
+[[norma]]
+id = "constituicao-federal"
+titulo = "Constituição da República Federativa do Brasil de 1988"
+especie = "constituicao"
+identificador = "Constituição Federal de 1988"
+tema = "constitucional"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+trecho_identificador = "CONSTITUIÇÃO DA REPÚBLICA FEDERATIVA DO BRASIL"
+
+[[norma]]
+id = "lei-introducao-normas"
+titulo = "Lei de Introdução às Normas do Direito Brasileiro (LINDB)"
+especie = "decreto_lei"
+identificador = "Decreto-Lei nº 4.657/1942"
+tema = "constitucional"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+trecho_identificador = "4.657"
+
+[[norma]]
+id = "lei-elaboracao-leis"
+titulo = "Elaboração e consolidação das leis"
+especie = "lei_complementar"
+identificador = "Lei Complementar nº 95/1998"
+tema = "constitucional"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp95.htm"
+trecho_identificador = "95"
+
+[[norma]]
+id = "lei-mandado-seguranca"
+titulo = "Lei do Mandado de Segurança"
+especie = "lei"
+identificador = "Lei nº 12.016/2009"
+tema = "constitucional"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12016.htm"
+trecho_identificador = "12.016"

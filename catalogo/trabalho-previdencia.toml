@@ -1,0 +1,17 @@
+[[norma]]
+id = "clt"
+titulo = "Consolidação das Leis do Trabalho (CLT)"
+especie = "decreto_lei"
+identificador = "Decreto-Lei nº 5.452/1943"
+tema = "trabalho-previdencia"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm"
+trecho_identificador = "5.452"
+
+[[norma]]
+id = "lei-beneficios-previdencia"
+titulo = "Lei de Benefícios da Previdência Social"
+especie = "lei"
+identificador = "Lei nº 8.213/1991"
+tema = "trabalho-previdencia"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm"
+trecho_identificador = "8.213"

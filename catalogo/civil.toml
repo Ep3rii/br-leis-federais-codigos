@@ -1,0 +1,62 @@
+[[norma]]
+id = "codigo-civil"
+titulo = "Código Civil"
+especie = "lei"
+identificador = "Lei nº 10.406/2002"
+tema = "civil"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+trecho_identificador = "10.406"
+
+[[norma]]
+id = "codigo-processo-civil"
+titulo = "Código de Processo Civil"
+especie = "lei"
+identificador = "Lei nº 13.105/2015"
+tema = "civil"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm"
+trecho_identificador = "13.105"
+
+[[norma]]
+id = "codigo-defesa-consumidor"
+titulo = "Código de Defesa do Consumidor"
+especie = "lei"
+identificador = "Lei nº 8.078/1990"
+tema = "civil"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"
+trecho_identificador = "8.078"
+
+[[norma]]
+id = "lei-inquilinato"
+titulo = "Lei do Inquilinato"
+especie = "lei"
+identificador = "Lei nº 8.245/1991"
+tema = "civil"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm"
+trecho_identificador = "8.245"
+
+[[norma]]
+id = "lei-registros-publicos"
+titulo = "Lei de Registros Públicos"
+especie = "lei"
+identificador = "Lei nº 6.015/1973"
+tema = "civil"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm"
+trecho_identificador = "6.015"
+
+[[norma]]
+id = "lei-juizados-especiais"
+titulo = "Lei dos Juizados Especiais"
+especie = "lei"
+identificador = "Lei nº 9.099/1995"
+tema = "civil"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/leis/l9099.htm"
+trecho_identificador = "9.099"
+
+[[norma]]
+id = "lei-direitos-autorais"
+titulo = "Lei de Direitos Autorais"
+especie = "lei"
+identificador = "Lei nº 9.610/1998"
+tema = "civil"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/leis/l9610.htm"
+trecho_identificador = "9.610"

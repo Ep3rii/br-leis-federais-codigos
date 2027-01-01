@@ -1,0 +1,17 @@
+[[norma]]
+id = "lgpd"
+titulo = "Lei Geral de Proteção de Dados Pessoais (LGPD)"
+especie = "lei"
+identificador = "Lei nº 13.709/2018"
+tema = "digital"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+trecho_identificador = "13.709"
+
+[[norma]]
+id = "marco-civil-internet"
+titulo = "Marco Civil da Internet"
+especie = "lei"
+identificador = "Lei nº 12.965/2014"
+tema = "digital"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm"
+trecho_identificador = "12.965"

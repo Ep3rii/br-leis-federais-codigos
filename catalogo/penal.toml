@@ -1,0 +1,53 @@
+[[norma]]
+id = "codigo-penal"
+titulo = "Código Penal"
+especie = "decreto_lei"
+identificador = "Decreto-Lei nº 2.848/1940"
+tema = "penal"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+trecho_identificador = "2.848"
+
+[[norma]]
+id = "codigo-processo-penal"
+titulo = "Código de Processo Penal"
+especie = "decreto_lei"
+identificador = "Decreto-Lei nº 3.689/1941"
+tema = "penal"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm"
+trecho_identificador = "3.689"
+
+[[norma]]
+id = "codigo-penal-militar"
+titulo = "Código Penal Militar"
+especie = "decreto_lei"
+identificador = "Decreto-Lei nº 1.001/1969"
+tema = "penal"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/decreto-lei/del1001compilado.htm"
+trecho_identificador = "1.001"
+
+[[norma]]
+id = "lei-execucao-penal"
+titulo = "Lei de Execução Penal"
+especie = "lei"
+identificador = "Lei nº 7.210/1984"
+tema = "penal"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/leis/l7210compilado.htm"
+trecho_identificador = "7.210"
+
+[[norma]]
+id = "lei-drogas"
+titulo = "Lei de Drogas"
+especie = "lei"
+identificador = "Lei nº 11.343/2006"
+tema = "penal"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm"
+trecho_identificador = "11.343"
+
+[[norma]]
+id = "lei-maria-da-penha"
+titulo = "Lei Maria da Penha"
+especie = "lei"
+identificador = "Lei nº 11.340/2006"
+tema = "penal"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm"
+trecho_identificador = "11.340"

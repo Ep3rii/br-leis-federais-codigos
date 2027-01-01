@@ -1,0 +1,26 @@
+[[norma]]
+id = "codigo-tributario-nacional"
+titulo = "Código Tributário Nacional"
+especie = "lei"
+identificador = "Lei nº 5.172/1966"
+tema = "tributario-financeiro"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
+trecho_identificador = "5.172"
+
+[[norma]]
+id = "lei-responsabilidade-fiscal"
+titulo = "Lei de Responsabilidade Fiscal"
+especie = "lei_complementar"
+identificador = "Lei Complementar nº 101/2000"
+tema = "tributario-financeiro"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm"
+trecho_identificador = "101"
+
+[[norma]]
+id = "lei-orcamentos-publicos"
+titulo = "Normas gerais de orçamento público"
+especie = "lei"
+identificador = "Lei nº 4.320/1964"
+tema = "tributario-financeiro"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm"
+trecho_identificador = "4.320"

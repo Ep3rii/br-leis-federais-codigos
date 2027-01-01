@@ -1,0 +1,44 @@
+[[norma]]
+id = "lei-licitacoes"
+titulo = "Lei de Licitações e Contratos Administrativos"
+especie = "lei"
+identificador = "Lei nº 14.133/2021"
+tema = "administrativo"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+trecho_identificador = "14.133"
+
+[[norma]]
+id = "estatuto-servidores-federais"
+titulo = "Regime jurídico dos servidores públicos federais"
+especie = "lei"
+identificador = "Lei nº 8.112/1990"
+tema = "administrativo"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm"
+trecho_identificador = "8.112"
+
+[[norma]]
+id = "lei-processo-administrativo"
+titulo = "Lei do Processo Administrativo Federal"
+especie = "lei"
+identificador = "Lei nº 9.784/1999"
+tema = "administrativo"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+trecho_identificador = "9.784"
+
+[[norma]]
+id = "lei-improbidade"
+titulo = "Lei de Improbidade Administrativa"
+especie = "lei"
+identificador = "Lei nº 8.429/1992"
+tema = "administrativo"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm"
+trecho_identificador = "8.429"
+
+[[norma]]
+id = "lei-acesso-informacao"
+titulo = "Lei de Acesso à Informação"
+especie = "lei"
+identificador = "Lei nº 12.527/2011"
+tema = "administrativo"
+url_oficial = "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm"
+trecho_identificador = "12.527"
