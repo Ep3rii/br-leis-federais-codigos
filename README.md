@@ -28,7 +28,7 @@ O GitHub Actions verifica as fontes toda semana. Um arquivo só muda quando o te
 
 | Arquivo | Normas |
 |---|---|
-| `catalogo/constitucional.toml` | 4 |
+| `catalogo/constitucional.toml` | 5 |
 | `catalogo/civil.toml` | 7 |
 | `catalogo/penal.toml` | 6 |
 | `catalogo/trabalho-previdencia.toml` | 2 |
