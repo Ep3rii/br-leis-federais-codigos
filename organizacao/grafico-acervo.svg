@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 472" width="760" height="472" role="img" aria-label="Acervo: 40 feitas, 0 pendentes">
+<style>
+svg { --fundo: #ffffff; --texto: #191919; --apoio: #666666; --feita: #257de0; --pendente: #f47230 }
+@media (prefers-color-scheme: dark) {
+svg { --fundo: #191919; --texto: #efefef; --apoio: #9c9c9c; --feita: #338ced; --pendente: #e76624 }
+}
+text { font: 14px system-ui, -apple-system, "Segoe UI", sans-serif; fill: var(--texto) }
+.fundo { fill: var(--fundo) } .feita { fill: var(--feita) } .pendente { fill: var(--pendente) }
+.titulo { font-size: 17px; font-weight: 600 } .apoio { fill: var(--apoio) }
+.numero { font-size: 13px; font-weight: 600; text-anchor: middle; fill: #191919 }
+.sobre-feita { fill: #ffffff } .categoria { text-anchor: end }
+</style>
+<rect class="fundo" width="760" height="472" rx="6"/>
+<text class="titulo" x="20" y="30">Acervo</text>
+<text class="apoio" x="20" y="52">Normas por categoria: 40 feitas, 0 pendentes</text>
+<rect class="feita" x="210" y="66" width="12" height="12" rx="2"/>
+<text x="228" y="77">Feitas</text>
+<rect class="pendente" x="294" y="66" width="12" height="12" rx="2"/>
+<text x="312" y="77">Pendentes</text>
+<text class="categoria" x="198" y="108">Civil</text>
+<path class="feita" d="M210.0 92H696.0Q700.0 92 700.0 96V110Q700.0 114 696.0 114H210.0Z"/>
+<text class="numero sobre-feita" x="455.0" y="108">7</text>
+<text class="apoio" x="708.0" y="108">7</text>
+<text class="categoria" x="198" y="146">Social e ambiental</text>
+<path class="feita" d="M210.0 130H696.0Q700.0 130 700.0 134V148Q700.0 152 696.0 152H210.0Z"/>
+<text class="numero sobre-feita" x="455.0" y="146">7</text>
+<text class="apoio" x="708.0" y="146">7</text>
+<text class="categoria" x="198" y="184">Penal</text>
+<path class="feita" d="M210.0 168H626.0Q630.0 168 630.0 172V186Q630.0 190 626.0 190H210.0Z"/>
+<text class="numero sobre-feita" x="420.0" y="184">6</text>
+<text class="apoio" x="638.0" y="184">6</text>
+<text class="categoria" x="198" y="222">Administrativo</text>
+<path class="feita" d="M210.0 206H556.0Q560.0 206 560.0 210V224Q560.0 228 556.0 228H210.0Z"/>
+<text class="numero sobre-feita" x="385.0" y="222">5</text>
+<text class="apoio" x="568.0" y="222">5</text>
+<text class="categoria" x="198" y="260">Constitucional</text>
+<path class="feita" d="M210.0 244H556.0Q560.0 244 560.0 248V262Q560.0 266 556.0 266H210.0Z"/>
+<text class="numero sobre-feita" x="385.0" y="260">5</text>
+<text class="apoio" x="568.0" y="260">5</text>
+<text class="categoria" x="198" y="298">Tributário e financeiro</text>
+<path class="feita" d="M210.0 282H416.0Q420.0 282 420.0 286V300Q420.0 304 416.0 304H210.0Z"/>
+<text class="numero sobre-feita" x="315.0" y="298">3</text>
+<text class="apoio" x="428.0" y="298">3</text>
+<text class="categoria" x="198" y="336">Digital</text>
+<path class="feita" d="M210.0 320H346.0Q350.0 320 350.0 324V338Q350.0 342 346.0 342H210.0Z"/>
+<text class="numero sobre-feita" x="280.0" y="336">2</text>
+<text class="apoio" x="358.0" y="336">2</text>
+<text class="categoria" x="198" y="374">Empresarial</text>
+<path class="feita" d="M210.0 358H346.0Q350.0 358 350.0 362V376Q350.0 380 346.0 380H210.0Z"/>
+<text class="numero sobre-feita" x="280.0" y="374">2</text>
+<text class="apoio" x="358.0" y="374">2</text>
+<text class="categoria" x="198" y="412">Trabalho e previdência</text>
+<path class="feita" d="M210.0 396H346.0Q350.0 396 350.0 400V414Q350.0 418 346.0 418H210.0Z"/>
+<text class="numero sobre-feita" x="280.0" y="412">2</text>
+<text class="apoio" x="358.0" y="412">2</text>
+<text class="categoria" x="198" y="450">Eleitoral</text>
+<path class="feita" d="M210.0 434H276.0Q280.0 434 280.0 438V452Q280.0 456 276.0 456H210.0Z"/>
+<text class="numero sobre-feita" x="245.0" y="450">1</text>
+<text class="apoio" x="288.0" y="450">1</text>
+</svg>
