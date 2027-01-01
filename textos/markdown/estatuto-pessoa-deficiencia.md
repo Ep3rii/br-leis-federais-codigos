@@ -8,9 +8,9 @@ data_ato: "2015-07-06"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/584958/publicacao/34619049"
 coletado_em: "2027-01-01"
-artigos: 132
+artigos: 131
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "19e6dd484eb19ef6048cc667f0665cf5fa243ee5fce95fde4adb3dd497de03ad"
+sha256_conteudo: "a39d5acd6fbb6be83a3ae629f714dd2bcbd1b8d342677c8dda3d73a10230ec02"
 ---
 
 # Estatuto da Pessoa com Deficiência
@@ -1101,7 +1101,7 @@ A Consolidação das Leis do Trabalho (CLT), aprovada pelo Decreto-Lei nº 5.452
 
 ..................................................................................................
 
-- I - desempenho insuficiente ou inadaptação do aprendiz, salvo para o aprendiz com deficiência quando desprovido de recursos de acessibilidade, de tecnologias assistivas e de apoio necessário ao desempenho de suas atividades;
+I - desempenho insuficiente ou inadaptação do aprendiz, salvo para o aprendiz com deficiência quando desprovido de recursos de acessibilidade, de tecnologias assistivas e de apoio necessário ao desempenho de suas atividades;
 
 ..............................................................................................." (NR)
 
@@ -1115,17 +1115,17 @@ A Lei nº 7.853, de 24 de outubro de 1989, passa a vigorar com as seguintes alte
 
 "Art. 8º Constitui crime punível com reclusão de 2 (dois) a 5 (cinco) anos e multa:
 
-- I - recusar, cobrar valores adicionais, suspender, procrastinar, cancelar ou fazer cessar inscrição de aluno em estabelecimento de ensino de qualquer curso ou grau, público ou privado, em razão de sua deficiência;
+I - recusar, cobrar valores adicionais, suspender, procrastinar, cancelar ou fazer cessar inscrição de aluno em estabelecimento de ensino de qualquer curso ou grau, público ou privado, em razão de sua deficiência;
 
-- II - obstar inscrição em concurso público ou acesso de alguém a qualquer cargo ou emprego público, em razão de sua deficiência;
+II - obstar inscrição em concurso público ou acesso de alguém a qualquer cargo ou emprego público, em razão de sua deficiência;
 
-- III - negar ou obstar emprego, trabalho ou promoção à pessoa em razão de sua deficiência;
+III - negar ou obstar emprego, trabalho ou promoção à pessoa em razão de sua deficiência;
 
-- IV - recusar, retardar ou dificultar internação ou deixar de prestar assistência médico-hospitalar e ambulatorial à pessoa com deficiência;
+IV - recusar, retardar ou dificultar internação ou deixar de prestar assistência médico-hospitalar e ambulatorial à pessoa com deficiência;
 
-- V - deixar de cumprir, retardar ou frustrar execução de ordem judicial expedida na ação civil a que alude esta Lei;
+V - deixar de cumprir, retardar ou frustrar execução de ordem judicial expedida na ação civil a que alude esta Lei;
 
-- VI - recusar, retardar ou omitir dados técnicos indispensáveis à propositura da ação civil pública objeto desta Lei, quando requisitados.
+VI - recusar, retardar ou omitir dados técnicos indispensáveis à propositura da ação civil pública objeto desta Lei, quando requisitados.
 
 § 1º Se o crime for praticado contra pessoa com deficiência menor de 18 (dezoito) anos, a pena é agravada em 1/3 (um terço).
 
@@ -1143,7 +1143,7 @@ O art. 20 da Lei nº 8.036, de 11 de maio de 1990, passa a vigorar acrescido do 
 
 ....................................................................................................
 
-- XVIII - quando o trabalhador com deficiência, por prescrição, necessite adquirir órtese ou prótese para promoção de acessibilidade e de inclusão social.
+XVIII - quando o trabalhador com deficiência, por prescrição, necessite adquirir órtese ou prótese para promoção de acessibilidade e de inclusão social.
 
 ..............................................................................................." (NR)
 
@@ -1169,11 +1169,11 @@ A Lei nº 8.213, de 24 de julho de 1991, passa a vigorar com as seguintes altera
 
 "Art. 16. ...................................................................................
 
-- I - o cônjuge, a companheira, o companheiro e o filho não emancipado, de qualquer condição, menor de 21 (vinte e um) anos ou inválido ou que tenha deficiência intelectual ou mental ou deficiência grave;
+I - o cônjuge, a companheira, o companheiro e o filho não emancipado, de qualquer condição, menor de 21 (vinte e um) anos ou inválido ou que tenha deficiência intelectual ou mental ou deficiência grave;
 
 ..........................................................................................................
 
-- III - o irmão não emancipado, de qualquer condição, menor de 21 (vinte e um) anos ou inválido ou que tenha deficiência intelectual ou mental ou deficiência grave;
+III - o irmão não emancipado, de qualquer condição, menor de 21 (vinte e um) anos ou inválido ou que tenha deficiência intelectual ou mental ou deficiência grave;
 
 ..............................................................................................." (NR)
 
@@ -1185,7 +1185,7 @@ A Lei nº 8.213, de 24 de julho de 1991, passa a vigorar com as seguintes altera
 
 ....................................................................................................
 
-- II - para o filho, a pessoa a ele equiparada ou o irmão, de ambos os sexos, pela emancipação ou ao completar 21 (vinte e um) anos de idade, salvo se for inválido ou tiver deficiência intelectual ou mental ou deficiência grave;
+II - para o filho, a pessoa a ele equiparada ou o irmão, de ambos os sexos, pela emancipação ou ao completar 21 (vinte e um) anos de idade, salvo se for inválido ou tiver deficiência intelectual ou mental ou deficiência grave;
 
 ...........................................................................................................
 
@@ -1195,15 +1195,15 @@ A Lei nº 8.213, de 24 de julho de 1991, passa a vigorar com as seguintes altera
 
 "Art. 93. (VETADO):
 
-- I - (VETADO);
+I - (VETADO);
 
-- II - (VETADO);
+II - (VETADO);
 
-- III - (VETADO);
+III - (VETADO);
 
-- IV - (VETADO);
+IV - (VETADO);
 
-- V - (VETADO).
+V - (VETADO).
 
 § 1º A dispensa de pessoa com deficiência ou de beneficiário reabilitado da Previdência Social ao final de contrato por prazo determinado de mais de 90 (noventa) dias e a dispensa imotivada em contrato por prazo indeterminado somente poderão ocorrer após a contratação de outro trabalhador com deficiência ou beneficiário reabilitado da Previdência Social.
 
@@ -1233,7 +1233,7 @@ O art. 11 da Lei nº 8.429, de 2 de junho de 1992, passa a vigorar acrescido do 
 
 .....................................................................................................
 
-- IX - deixar de cumprir a exigência de requisitos de acessibilidade previstos na legislação." (NR)
+IX - deixar de cumprir a exigência de requisitos de acessibilidade previstos na legislação." (NR)
 
 ###### Art. 104
 
@@ -1247,15 +1247,15 @@ A Lei nº 8.666, de 21 de junho de 1993, passa a vigorar com as seguintes altera
 
 ....................................................................................................
 
-- V - produzidos ou prestados por empresas que comprovem cumprimento de reserva de cargos prevista em lei para pessoa com deficiência ou para reabilitado da Previdência Social e que atendam às regras de acessibilidade previstas na legislação.
+V - produzidos ou prestados por empresas que comprovem cumprimento de reserva de cargos prevista em lei para pessoa com deficiência ou para reabilitado da Previdência Social e que atendam às regras de acessibilidade previstas na legislação.
 
 ...........................................................................................................
 
 § 5º Nos processos de licitação, poderá ser estabelecida margem de preferência para:
 
-- I - produtos manufaturados e para serviços nacionais que atendam a normas técnicas brasileiras; e
+I - produtos manufaturados e para serviços nacionais que atendam a normas técnicas brasileiras; e
 
-- II - bens e serviços produzidos ou prestados por empresas que comprovem cumprimento de reserva de cargos prevista em lei para pessoa com deficiência ou para reabilitado da Previdência Social e que atendam às regras de acessibilidade previstas na legislação.
+II - bens e serviços produzidos ou prestados por empresas que comprovem cumprimento de reserva de cargos prevista em lei para pessoa com deficiência ou para reabilitado da Previdência Social e que atendam às regras de acessibilidade previstas na legislação.
 
 ..............................................................................................." (NR)
 
@@ -1297,7 +1297,7 @@ A Lei nº 9.029, de 13 de abril de 1995, passa a vigorar com as seguintes altera
 
 "Art. 4º .....................................................................................
 
-- I - a reintegração com ressarcimento integral de todo o período de afastamento, mediante pagamento das remunerações devidas, corrigidas monetariamente e acrescidas de juros legais;
+I - a reintegração com ressarcimento integral de todo o período de afastamento, mediante pagamento das remunerações devidas, corrigidas monetariamente e acrescidas de juros legais;
 
 ..............................................................................................." (NR)
 
@@ -1333,7 +1333,7 @@ Parágrafo único. Para os efeitos deste Código, são consideradas vias terrest
 
 ..................................................................................................
 
-- XVII - ......................................................................................
+XVII - ......................................................................................
 
 Infração - grave;
 
@@ -1347,7 +1347,7 @@ O inciso VI e o § 1º do art. 56 da Lei nº 9.615, de 24 de março de 1998, pas
 
 .....................................................................................................
 
-- VI - 2,7% (dois inteiros e sete décimos por cento) da arrecadação bruta dos concursos de prognósticos e loterias federais e similares cuja realização estiver sujeita a autorização federal, deduzindo-se esse valor do montante destinado aos prêmios;
+VI - 2,7% (dois inteiros e sete décimos por cento) da arrecadação bruta dos concursos de prognósticos e loterias federais e similares cuja realização estiver sujeita a autorização federal, deduzindo-se esse valor do montante destinado aos prêmios;
 
 ..........................................................................................................
 
@@ -1367,33 +1367,33 @@ A Lei nº 10.098, de 19 de dezembro de 2000, passa a vigorar com as seguintes al
 
 "Art. 2º .....................................................................................
 
-- I - acessibilidade: possibilidade e condição de alcance para utilização, com segurança e autonomia, de espaços, mobiliários, equipamentos urbanos, edificações, transportes, informação e comunicação, inclusive seus sistemas e tecnologias, bem como de outros serviços e instalações abertos ao público, de uso público ou privados de uso coletivo, tanto na zona urbana como na rural, por pessoa com deficiência ou com mobilidade reduzida;
+I - acessibilidade: possibilidade e condição de alcance para utilização, com segurança e autonomia, de espaços, mobiliários, equipamentos urbanos, edificações, transportes, informação e comunicação, inclusive seus sistemas e tecnologias, bem como de outros serviços e instalações abertos ao público, de uso público ou privados de uso coletivo, tanto na zona urbana como na rural, por pessoa com deficiência ou com mobilidade reduzida;
 
-- II - barreiras: qualquer entrave, obstáculo, atitude ou comportamento que limite ou impeça a participação social da pessoa, bem como o gozo, a fruição e o exercício de seus direitos à acessibilidade, à liberdade de movimento e de expressão, à comunicação, ao acesso à informação, à compreensão, à circulação com segurança, entre outros, classificadas em:
+II - barreiras: qualquer entrave, obstáculo, atitude ou comportamento que limite ou impeça a participação social da pessoa, bem como o gozo, a fruição e o exercício de seus direitos à acessibilidade, à liberdade de movimento e de expressão, à comunicação, ao acesso à informação, à compreensão, à circulação com segurança, entre outros, classificadas em:
 
-  - a) barreiras urbanísticas: as existentes nas vias e nos espaços públicos e privados abertos ao público ou de uso coletivo;
+a) barreiras urbanísticas: as existentes nas vias e nos espaços públicos e privados abertos ao público ou de uso coletivo;
 
-  - b) barreiras arquitetônicas: as existentes nos edifícios públicos e privados;
+b) barreiras arquitetônicas: as existentes nos edifícios públicos e privados;
 
-  - c) barreiras nos transportes: as existentes nos sistemas e meios de transportes;
+c) barreiras nos transportes: as existentes nos sistemas e meios de transportes;
 
-  - d) barreiras nas comunicações e na informação: qualquer entrave, obstáculo, atitude ou comportamento que dificulte ou impossibilite a expressão ou o recebimento de mensagens e de informações por intermédio de sistemas de comunicação e de tecnologia da informação;
+d) barreiras nas comunicações e na informação: qualquer entrave, obstáculo, atitude ou comportamento que dificulte ou impossibilite a expressão ou o recebimento de mensagens e de informações por intermédio de sistemas de comunicação e de tecnologia da informação;
 
-- III - pessoa com deficiência: aquela que tem impedimento de longo prazo de natureza física, mental, intelectual ou sensorial, o qual, em interação com uma ou mais barreiras, pode obstruir sua participação plena e efetiva na sociedade em igualdade de condições com as demais pessoas;
+III - pessoa com deficiência: aquela que tem impedimento de longo prazo de natureza física, mental, intelectual ou sensorial, o qual, em interação com uma ou mais barreiras, pode obstruir sua participação plena e efetiva na sociedade em igualdade de condições com as demais pessoas;
 
-- IV - pessoa com mobilidade reduzida: aquela que tenha, por qualquer motivo, dificuldade de movimentação, permanente ou temporária, gerando redução efetiva da mobilidade, da flexibilidade, da coordenação motora ou da percepção, incluindo idoso, gestante, lactante, pessoa com criança de colo e obeso;
+IV - pessoa com mobilidade reduzida: aquela que tenha, por qualquer motivo, dificuldade de movimentação, permanente ou temporária, gerando redução efetiva da mobilidade, da flexibilidade, da coordenação motora ou da percepção, incluindo idoso, gestante, lactante, pessoa com criança de colo e obeso;
 
-- V - acompanhante: aquele que acompanha a pessoa com deficiência, podendo ou não desempenhar as funções de atendente pessoal;
+V - acompanhante: aquele que acompanha a pessoa com deficiência, podendo ou não desempenhar as funções de atendente pessoal;
 
-- VI - elemento de urbanização: quaisquer componentes de obras de urbanização, tais como os referentes a pavimentação, saneamento, encanamento para esgotos, distribuição de energia elétrica e de gás, iluminação pública, serviços de comunicação, abastecimento e distribuição de água, paisagismo e os que materializam as indicações do planejamento urbanístico;
+VI - elemento de urbanização: quaisquer componentes de obras de urbanização, tais como os referentes a pavimentação, saneamento, encanamento para esgotos, distribuição de energia elétrica e de gás, iluminação pública, serviços de comunicação, abastecimento e distribuição de água, paisagismo e os que materializam as indicações do planejamento urbanístico;
 
-- VII - mobiliário urbano: conjunto de objetos existentes nas vias e nos espaços públicos, superpostos ou adicionados aos elementos de urbanização ou de edificação, de forma que sua modificação ou seu traslado não provoque alterações substanciais nesses elementos, tais como semáforos, postes de sinalização e similares, terminais e pontos de acesso coletivo às telecomunicações, fontes de água, lixeiras, toldos, marquises, bancos, quiosques e quaisquer outros de natureza análoga;
+VII - mobiliário urbano: conjunto de objetos existentes nas vias e nos espaços públicos, superpostos ou adicionados aos elementos de urbanização ou de edificação, de forma que sua modificação ou seu traslado não provoque alterações substanciais nesses elementos, tais como semáforos, postes de sinalização e similares, terminais e pontos de acesso coletivo às telecomunicações, fontes de água, lixeiras, toldos, marquises, bancos, quiosques e quaisquer outros de natureza análoga;
 
-- VIII - tecnologia assistiva ou ajuda técnica: produtos, equipamentos, dispositivos, recursos, metodologias, estratégias, práticas e serviços que objetivem promover a funcionalidade, relacionada à atividade e à participação da pessoa com deficiência ou com mobilidade reduzida, visando à sua autonomia, independência, qualidade de vida e inclusão social;
+VIII - tecnologia assistiva ou ajuda técnica: produtos, equipamentos, dispositivos, recursos, metodologias, estratégias, práticas e serviços que objetivem promover a funcionalidade, relacionada à atividade e à participação da pessoa com deficiência ou com mobilidade reduzida, visando à sua autonomia, independência, qualidade de vida e inclusão social;
 
-- IX - comunicação: forma de interação dos cidadãos que abrange, entre outras opções, as línguas, inclusive a Língua Brasileira de Sinais (Libras), a visualização de textos, o Braille, o sistema de sinalização ou de comunicação tátil, os caracteres ampliados, os dispositivos multimídia, assim como a linguagem simples, escrita e oral, os sistemas auditivos e os meios de voz digitalizados e os modos, meios e formatos aumentativos e alternativos de comunicação, incluindo as tecnologias da informação e das comunicações;
+IX - comunicação: forma de interação dos cidadãos que abrange, entre outras opções, as línguas, inclusive a Língua Brasileira de Sinais (Libras), a visualização de textos, o Braille, o sistema de sinalização ou de comunicação tátil, os caracteres ampliados, os dispositivos multimídia, assim como a linguagem simples, escrita e oral, os sistemas auditivos e os meios de voz digitalizados e os modos, meios e formatos aumentativos e alternativos de comunicação, incluindo as tecnologias da informação e das comunicações;
 
-- X - desenho universal: concepção de produtos, ambientes, programas e serviços a serem usados por todas as pessoas, sem necessidade de adaptação ou de projeto específico, incluindo os recursos de tecnologia assistiva." (NR)
+X - desenho universal: concepção de produtos, ambientes, programas e serviços a serem usados por todas as pessoas, sem necessidade de adaptação ou de projeto específico, incluindo os recursos de tecnologia assistiva." (NR)
 
 "Art. 3º O planejamento e a urbanização das vias públicas, dos parques e dos demais espaços de uso público deverão ser concebidos e executados de forma a torná-los acessíveis para todas as pessoas, inclusive para aquelas com deficiência ou com mobilidade reduzida.
 
@@ -1415,9 +1415,9 @@ A Lei nº 10.257, de 10 de julho de 2001 (Estatuto da Cidade), passa a vigorar c
 
 ....................................................................................................
 
-- III - promover, por iniciativa própria e em conjunto com os Estados, o Distrito Federal e os Municípios, programas de construção de moradias e melhoria das condições habitacionais, de saneamento básico, das calçadas, dos passeios públicos, do mobiliário urbano e dos demais espaços de uso público;
+III - promover, por iniciativa própria e em conjunto com os Estados, o Distrito Federal e os Municípios, programas de construção de moradias e melhoria das condições habitacionais, de saneamento básico, das calçadas, dos passeios públicos, do mobiliário urbano e dos demais espaços de uso público;
 
-- IV - instituir diretrizes para desenvolvimento urbano, inclusive habitação, saneamento básico, transporte e mobilidade urbana, que incluam regras de acessibilidade aos locais de uso público;
+IV - instituir diretrizes para desenvolvimento urbano, inclusive habitação, saneamento básico, transporte e mobilidade urbana, que incluam regras de acessibilidade aos locais de uso público;
 
 ..............................................................................................." (NR)
 
@@ -1433,19 +1433,19 @@ A Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), passa a vigorar com 
 
 "Art. 3º São absolutamente incapazes de exercer pessoalmente os atos da vida civil os menores de 16 (dezesseis) anos.
 
-- I - (Revogado);
+I - (Revogado);
 
-- II - (Revogado);
+II - (Revogado);
 
-- III - (Revogado)." (NR)
+III - (Revogado)." (NR)
 
 "Art. 4º São incapazes, relativamente a certos atos ou à maneira de os exercer:
 
 ...........................................................................................................
 
-- II - os ébrios habituais e os viciados em tóxico;
+II - os ébrios habituais e os viciados em tóxico;
 
-- III - aqueles que, por causa transitória ou permanente, não puderem exprimir sua vontade;
+III - aqueles que, por causa transitória ou permanente, não puderem exprimir sua vontade;
 
 ..........................................................................................................
 
@@ -1455,9 +1455,9 @@ Parágrafo único. A capacidade dos indígenas será regulada por legislação e
 
 ...................................................................................................
 
-- II - (Revogado);
+II - (Revogado);
 
-- III - (Revogado);
+III - (Revogado);
 
 .....................................................................................................
 
@@ -1469,7 +1469,7 @@ Parágrafo único. A capacidade dos indígenas será regulada por legislação e
 
 "Art. 1.548 ..............................................................................
 
-- I - (Revogado);
+I - (Revogado);
 
 ..............................................................................................." (NR)
 
@@ -1485,19 +1485,19 @@ Parágrafo único. A capacidade dos indígenas será regulada por legislação e
 
 .....................................................................................................
 
-- III - a ignorância, anterior ao casamento, de defeito físico irremediável que não caracterize deficiência ou de moléstia grave e transmissível, por contágio ou por herança, capaz de pôr em risco a saúde do outro cônjuge ou de sua descendência;
+III - a ignorância, anterior ao casamento, de defeito físico irremediável que não caracterize deficiência ou de moléstia grave e transmissível, por contágio ou por herança, capaz de pôr em risco a saúde do outro cônjuge ou de sua descendência;
 
-- IV - (Revogado)." (NR)
+IV - (Revogado)." (NR)
 
 "Art. 1.767 ..............................................................................
 
-- I - aqueles que, por causa transitória ou permanente, não puderem exprimir sua vontade;
+I - aqueles que, por causa transitória ou permanente, não puderem exprimir sua vontade;
 
-- II - (Revogado);
+II - (Revogado);
 
-- III - os ébrios habituais e os viciados em tóxico;
+III - os ébrios habituais e os viciados em tóxico;
 
-- IV - (Revogado);
+IV - (Revogado);
 
 ..............................................................................................." (NR)
 
@@ -1505,15 +1505,15 @@ Parágrafo único. A capacidade dos indígenas será regulada por legislação e
 
 ..........................................................................................................
 
-- IV - pela própria pessoa." (NR)
+IV - pela própria pessoa." (NR)
 
 "Art. 1.769 O Ministério Público somente promoverá o processo que define os termos da curatela:
 
-- I - nos casos de deficiência mental ou intelectual;
+I - nos casos de deficiência mental ou intelectual;
 
 ..........................................................................................................
 
-- III - se, existindo, forem menores ou incapazes as pessoas mencionadas no inciso II." (NR)
+III - se, existindo, forem menores ou incapazes as pessoas mencionadas no inciso II." (NR)
 
 "Art. 1.771 Antes de se pronunciar acerca dos termos da curatela, o juiz, que deverá ser assistido por equipe multidisciplinar, entrevistará pessoalmente o interditando." (NR)
 
@@ -1541,9 +1541,7 @@ O Título IV do Livro IV da Parte Especial da Lei nº 10.406, de 10 de janeiro d
 
 Da Tomada de Decisão Apoiada
 
-###### Art. 1.783-A
-
-A tomada de decisão apoiada é o processo pelo qual a pessoa com deficiência elege pelo menos 2 (duas) pessoas idôneas, com as quais mantenha vínculos e que gozem de sua confiança, para prestar-lhe apoio na tomada de decisão sobre atos da vida civil, fornecendo-lhes os elementos e informações necessários para que possa exercer sua capacidade.
+Art. 1.783-A A tomada de decisão apoiada é o processo pelo qual a pessoa com deficiência elege pelo menos 2 (duas) pessoas idôneas, com as quais mantenha vínculos e que gozem de sua confiança, para prestar-lhe apoio na tomada de decisão sobre atos da vida civil, fornecendo-lhes os elementos e informações necessários para que possa exercer sua capacidade.
 
 § 1º Para formular pedido de tomada de decisão apoiada, a pessoa com deficiência e os apoiadores devem apresentar termo em que constem os limites do apoio a ser oferecido e os compromissos dos apoiadores, inclusive o prazo de vigência do acordo e o respeito a vontade, aos direitos e aos interesses da pessoa que devem apoiar.
 
@@ -1585,11 +1583,11 @@ O inciso IV do art. 46 da Lei nº 11.904, de 14 de janeiro de 2009, passa a vigo
 
 ....................................................................................................
 
-- IV - ..........................................................................................
+IV - ..........................................................................................
 
 ...................................................................................................
 
-  - k) de acessibilidade a todas as pessoas.
+k) de acessibilidade a todas as pessoas.
 
 ............................................................................................... " (NR)
 
@@ -1601,9 +1599,9 @@ A Lei nº 12.587, de 3 de janeiro de 2012, passa a vigorar acrescida do seguinte
 
 § 1º Para concorrer às vagas reservadas na forma do caput deste artigo, o condutor com deficiência deverá observar os seguintes requisitos quanto ao veículo utilizado:
 
-- I - ser de sua propriedade e por ele conduzido; e
+I - ser de sua propriedade e por ele conduzido; e
 
-- II - estar adaptado às suas necessidades, nos termos da legislação vigente.
+II - estar adaptado às suas necessidades, nos termos da legislação vigente.
 
 § 2º No caso de não preenchimento das vagas na forma estabelecida no caput deste artigo, as remanescentes devem ser disponibilizadas para os demais concorrentes."
 

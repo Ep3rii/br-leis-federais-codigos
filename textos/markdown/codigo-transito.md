@@ -10,7 +10,7 @@ fonte: "https://legis.senado.leg.br/norma/551379/publicacao/34619690"
 coletado_em: "2027-01-01"
 artigos: 392
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "040f44f94ad120daa86db40f4bdb41326cb09b66d5fb19cf7f8705f21319855a"
+sha256_conteudo: "aacb155978cc9165a5b5f529db27907667fd0ab5f5e9647d7be2fe645dd33248"
 ---
 
 # Código de Trânsito Brasileiro
@@ -5267,4 +5267,6 @@ VIAS E ÁREAS DE PEDESTRES - vias ou conjunto de vias destinadas à circulação
 
 VIADUTO - obra de construção civil destinada a transpor uma depressão de terreno ou servir de passagem superior.
 
-## ANEXO II – SINALIZAÇÃO - (Publicado no Diário Oficial da União p. 21229/21246, e disponível no texto digitalizado)
+## ANEXO II – SINALIZAÇÃO
+
+(Publicado no Diário Oficial da União p. 21229/21246, e disponível no texto digitalizado)

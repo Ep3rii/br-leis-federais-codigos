@@ -10,7 +10,7 @@ fonte: "https://legis.senado.leg.br/norma/589574/publicacao/34619111"
 coletado_em: "2027-01-01"
 artigos: 91
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "bc37354eefc90587ca1276b3be1bfed9c297e0fe7893e861edf16675060d85dc"
+sha256_conteudo: "5a953859f01c7cc0cc63ac8fecbe6f25fb4e3825ecbbb6389015a2edca122670"
 ---
 
 # Código Florestal
@@ -1351,13 +1351,13 @@ O art. 9º-A da Lei nº 6.938, de 31 de agosto de 1981, passa a vigorar com a se
 
 § 1º O instrumento ou termo de instituição da servidão ambiental deve incluir, no mínimo, os seguintes itens:
 
-- I - memorial descritivo da área da servidão ambiental, contendo pelo menos um ponto de amarração georreferenciado;
+I - memorial descritivo da área da servidão ambiental, contendo pelo menos um ponto de amarração georreferenciado;
 
-- II - objeto da servidão ambiental;
+II - objeto da servidão ambiental;
 
-- III - direitos e deveres do proprietário ou possuidor instituidor;
+III - direitos e deveres do proprietário ou possuidor instituidor;
 
-- IV - prazo durante o qual a área permanecerá como servidão ambiental.
+IV - prazo durante o qual a área permanecerá como servidão ambiental.
 
 § 2º A servidão ambiental não se aplica às Áreas de Preservação Permanente e à Reserva Legal mínima exigida.
 
@@ -1365,9 +1365,9 @@ O art. 9º-A da Lei nº 6.938, de 31 de agosto de 1981, passa a vigorar com a se
 
 § 4º Devem ser objeto de averbação na matrícula do imóvel no registro de imóveis competente:
 
-- I - o instrumento ou termo de instituição da servidão ambiental;
+I - o instrumento ou termo de instituição da servidão ambiental;
 
-- II - o contrato de alienação, cessão ou transferência da servidão ambiental.
+II - o contrato de alienação, cessão ou transferência da servidão ambiental.
 
 § 5º Na hipótese de compensação de Reserva Legal, a servidão ambiental deve ser averbada na matrícula de todos os imóveis envolvidos.
 
@@ -1401,39 +1401,39 @@ A Lei nº 6.938, de 31 de agosto de 1981, passa a vigorar acrescida dos seguinte
 
 § 1º O contrato referido no caput deve conter, no mínimo, os seguintes itens:
 
-- I - a delimitação da área submetida a preservação, conservação ou recuperação ambiental;
+I - a delimitação da área submetida a preservação, conservação ou recuperação ambiental;
 
-- II - o objeto da servidão ambiental;
+II - o objeto da servidão ambiental;
 
-- III - os direitos e deveres do proprietário instituidor e dos futuros adquirentes ou sucessores;
+III - os direitos e deveres do proprietário instituidor e dos futuros adquirentes ou sucessores;
 
-- IV - os direitos e deveres do detentor da servidão ambiental;
+IV - os direitos e deveres do detentor da servidão ambiental;
 
-- V - os benefícios de ordem econômica do instituidor e do detentor da servidão ambiental;
+V - os benefícios de ordem econômica do instituidor e do detentor da servidão ambiental;
 
-- VI - a previsão legal para garantir o seu cumprimento, inclusive medidas judiciais necessárias, em caso de ser descumprido.
+VI - a previsão legal para garantir o seu cumprimento, inclusive medidas judiciais necessárias, em caso de ser descumprido.
 
 § 2º São deveres do proprietário do imóvel serviente, entre outras obrigações estipuladas no contrato:
 
-- I - manter a área sob servidão ambiental;
+I - manter a área sob servidão ambiental;
 
-- II - prestar contas ao detentor da servidão ambiental sobre as condições dos recursos naturais ou artificiais;
+II - prestar contas ao detentor da servidão ambiental sobre as condições dos recursos naturais ou artificiais;
 
-- III - permitir a inspeção e a fiscalização da área pelo detentor da servidão ambiental;
+III - permitir a inspeção e a fiscalização da área pelo detentor da servidão ambiental;
 
-- IV - defender a posse da área serviente, por todos os meios em direito admitidos.
+IV - defender a posse da área serviente, por todos os meios em direito admitidos.
 
 § 3º São deveres do detentor da servidão ambiental, entre outras obrigações estipuladas no contrato:
 
-- I - documentar as características ambientais da propriedade;
+I - documentar as características ambientais da propriedade;
 
-- II - monitorar periodicamente a propriedade para verificar se a servidão ambiental está sendo mantida;
+II - monitorar periodicamente a propriedade para verificar se a servidão ambiental está sendo mantida;
 
-- III - prestar informações necessárias a quaisquer interessados na aquisição ou aos sucessores da propriedade;
+III - prestar informações necessárias a quaisquer interessados na aquisição ou aos sucessores da propriedade;
 
-- IV - manter relatórios e arquivos atualizados com as atividades da área objeto da servidão;
+IV - manter relatórios e arquivos atualizados com as atividades da área objeto da servidão;
 
-- V - defender judicialmente a servidão ambiental."
+V - defender judicialmente a servidão ambiental."
 
 ###### Art. 80
 
@@ -1445,11 +1445,11 @@ A alínea d do inciso II do § 1º do art. 10 da Lei nº 9.393, de 19 de dezembr
 
 ...................................................................................................
 
-- II - ...........................................................................................
+II - ...........................................................................................
 
 ..................................................................................................
 
-  - d) sob regime de servidão ambiental;
+d) sob regime de servidão ambiental;
 
 ............................................................................................."(NR)
 

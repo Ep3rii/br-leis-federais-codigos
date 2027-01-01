@@ -10,7 +10,7 @@ fonte: "https://legis.senado.leg.br/norma/572125/publicacao/34620955"
 coletado_em: "2027-01-01"
 artigos: 57
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "5212a485500b3ad028555a384613265f47392226bf82a12741afb5c1f0f24058"
+sha256_conteudo: "270bd0944d6da86a7d62b4c533df3ea9d748c81a89c9702c1f2a6a4d34dbaec0"
 ---
 
 # Lei Maria da Penha
@@ -575,7 +575,7 @@ O art. 313 do Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Process
 
 ..................................................................................................
 
-- IV - se o crime envolver violência doméstica e familiar contra a mulher, nos termos da lei específica, para garantir a execução das medidas protetivas de urgência." (NR)
+IV - se o crime envolver violência doméstica e familiar contra a mulher, nos termos da lei específica, para garantir a execução das medidas protetivas de urgência." (NR)
 
 ###### Art. 43
 
@@ -585,11 +585,11 @@ A alínea f do inciso II do art. 61 do Decreto-Lei nº 2.848, de 7 de dezembro d
 
 ..................................................................................................
 
-- II - ............................................................................................
+II - ............................................................................................
 
 ..................................................................................................
 
-  - f) com abuso de autoridade ou prevalecendo-se de relações domésticas, de coabitação ou de hospitalidade, ou com violência contra a mulher na forma da lei específica;
+f) com abuso de autoridade ou prevalecendo-se de relações domésticas, de coabitação ou de hospitalidade, ou com violência contra a mulher na forma da lei específica;
 
 .................................................................................. " (NR)
 

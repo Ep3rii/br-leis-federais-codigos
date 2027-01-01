@@ -23,6 +23,7 @@
 ## constitucional
 
 - [Constituição da República Federativa do Brasil de 1988](textos/markdown/constituicao-federal.md): Constituição Federal de 1988
+- [Ato das Disposições Constitucionais Transitórias (ADCT)](textos/markdown/adct.md): ADCT de 1988
 - [Lei de Introdução às Normas do Direito Brasileiro (LINDB)](textos/markdown/lei-introducao-normas.md): Decreto-Lei nº 4.657/1942
 - [Elaboração e consolidação das leis](textos/markdown/lei-elaboracao-leis.md): Lei Complementar nº 95/1998
 - [Lei do Mandado de Segurança](textos/markdown/lei-mandado-seguranca.md): Lei nº 12.016/2009

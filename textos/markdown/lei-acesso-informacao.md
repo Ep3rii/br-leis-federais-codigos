@@ -10,7 +10,7 @@ fonte: "https://legis.senado.leg.br/norma/584383/publicacao/34951398"
 coletado_em: "2027-01-01"
 artigos: 47
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "7b65b404124497d186abda8fb1c32b5fa20c2d7452d8867722b2726753fa3ecb"
+sha256_conteudo: "35095dc690818056032f45949443f7eeb45b49cea9f0ef0c038248b4128d2da1"
 ---
 
 # Lei de Acesso à Informação
@@ -605,7 +605,7 @@ O inciso VI do art. 116 da Lei nº 8.112, de 11 de dezembro de 1990, passa a vig
 
 ..................................................................................................
 
-- VI - levar as irregularidades de que tiver ciência em razão do cargo ao conhecimento da autoridade superior ou, quando houver suspeita de envolvimento desta, ao conhecimento de outra autoridade competente para apuração;
+VI - levar as irregularidades de que tiver ciência em razão do cargo ao conhecimento da autoridade superior ou, quando houver suspeita de envolvimento desta, ao conhecimento de outra autoridade competente para apuração;
 
 ...............................................................................................” (NR)
 

@@ -10,7 +10,7 @@ fonte: "https://legis.senado.leg.br/norma/572128/publicacao/34620956"
 coletado_em: "2027-01-01"
 artigos: 100
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "4f9f22e2f0d8e8e0aa64a85df85069030c1bcdde3d81635127668f3c4905517f"
+sha256_conteudo: "b477056b00263151e196092a83e00ee94e400b12e5b0b3744fd7e9b942a8b867"
 ---
 
 # Lei de Drogas
@@ -235,7 +235,9 @@ Os conselhos de políticas sobre drogas, constituídos por Estados, Distrito Fed
 
 (VETADO na Lei nº 13.840, de 5/6/2019)
 
-##### CAPÍTULO III - (VETADO)
+##### CAPÍTULO III
+
+(VETADO)
 
 ###### Art. 9º
 

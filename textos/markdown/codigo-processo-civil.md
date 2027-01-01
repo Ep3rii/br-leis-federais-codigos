@@ -10,7 +10,7 @@ fonte: "https://legis.senado.leg.br/norma/584917/publicacao/34619046"
 coletado_em: "2027-01-01"
 artigos: 1073
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "884d2c1c2ececfe95d41904ce1531e063e840ecdeeff8a1f5863d1bb31a8df8f"
+sha256_conteudo: "46bd9c394fd7a9ba279a6e777d78966df1492f80611e1edfc593823e11a4485b"
 ---
 
 # Código de Processo Civil
@@ -10473,7 +10473,7 @@ O inciso II do art. 14 da Lei nº 9.289, de 4 de julho de 1996, passa a vigorar 
 
 ..................................................................................................
 
-- II - aquele que recorrer da sentença adiantará a outra metade das custas, comprovando o adiantamento no ato de interposição do recurso, sob pena de deserção, observado o disposto nos §§ 1º a 7º do art. 1.007 do Código de Processo Civil;
+II - aquele que recorrer da sentença adiantará a outra metade das custas, comprovando o adiantamento no ato de interposição do recurso, sob pena de deserção, observado o disposto nos §§ 1º a 7º do art. 1.007 do Código de Processo Civil;
 
 ..............................................................................................." (NR)
 
@@ -10535,11 +10535,11 @@ O art. 275 da Lei nº 4.737, de 15 de julho de 1965 (Código Eleitoral), passa a
 
 § 4º Nos tribunais:
 
-- I - o relator apresentará os embargos em mesa na sessão subsequente, proferindo voto;
+I - o relator apresentará os embargos em mesa na sessão subsequente, proferindo voto;
 
-- II - não havendo julgamento na sessão referida no inciso I, será o recurso incluído em pauta;
+II - não havendo julgamento na sessão referida no inciso I, será o recurso incluído em pauta;
 
-- III - vencido o relator, outro será designado para lavrar o acórdão.
+III - vencido o relator, outro será designado para lavrar o acórdão.
 
 § 5º Os embargos de declaração interrompem o prazo para a interposição de recurso.
 
@@ -10571,13 +10571,13 @@ O Capítulo III do Título V da Lei nº 6.015, de 31 de dezembro de 1973 (Lei de
 
 "Art. 216-A. Sem prejuízo da via jurisdicional, é admitido o pedido de reconhecimento extrajudicial de usucapião, que será processado diretamente perante o cartório do registro de imóveis da comarca em que estiver situado o imóvel usucapiendo, a requerimento do interessado, representado por advogado, instruído com:
 
-- I - ata notarial lavrada pelo tabelião, atestando o tempo de posse do requerente e seus antecessores, conforme o caso e suas circunstâncias;
+I - ata notarial lavrada pelo tabelião, atestando o tempo de posse do requerente e seus antecessores, conforme o caso e suas circunstâncias;
 
-- II - planta e memorial descritivo assinado por profissional legalmente habilitado, com prova de anotação de responsabilidade técnica no respectivo conselho de fiscalização profissional, e pelos titulares de direitos reais e de outros direitos registrados ou averbados na matrícula do imóvel usucapiendo e na matrícula dos imóveis confinantes;
+II - planta e memorial descritivo assinado por profissional legalmente habilitado, com prova de anotação de responsabilidade técnica no respectivo conselho de fiscalização profissional, e pelos titulares de direitos reais e de outros direitos registrados ou averbados na matrícula do imóvel usucapiendo e na matrícula dos imóveis confinantes;
 
-- III - certidões negativas dos distribuidores da comarca da situação do imóvel e do domicílio do requerente;
+III - certidões negativas dos distribuidores da comarca da situação do imóvel e do domicílio do requerente;
 
-- IV - justo título ou quaisquer outros documentos que demonstrem a origem, a continuidade, a natureza e o tempo da posse, tais como o pagamento dos impostos e das taxas que incidirem sobre o imóvel.
+IV - justo título ou quaisquer outros documentos que demonstrem a origem, a continuidade, a natureza e o tempo da posse, tais como o pagamento dos impostos e das taxas que incidirem sobre o imóvel.
 
 § 1º O pedido será autuado pelo registrador, prorrogando-se o prazo da prenotação até o acolhimento ou a rejeição do pedido.
 

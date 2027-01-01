@@ -10,7 +10,7 @@ fonte: "https://legis.senado.leg.br/norma/550121/publicacao/34619996"
 coletado_em: "2027-01-01"
 artigos: 91
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "b8ce7fa975b49c8635be68f920ce61b40f36bb01bca1d03c6fbfec06c1fd8e99"
+sha256_conteudo: "13603656cbf894d98f39627a3e06e3ecb75ba4a3c349739c3b3995859d5d339f"
 ---
 
 # Lei do Inquilinato
@@ -849,7 +849,7 @@ O inciso II do art. 167 e o art. 169 da Lei n° 6.015, de 31 de dezembro de 1973
 
 "Art. 167. ..............................................................................................
 
-- II - .........................................................................................................
+II - .........................................................................................................
 
 16) do contrato de locação, para os fins de exercício de direito de preferência."
 
@@ -857,7 +857,7 @@ O inciso II do art. 167 e o art. 169 da Lei n° 6.015, de 31 de dezembro de 1973
 
 ...............................................................................................................
 
-- III - o registro previsto no n° 3 do inciso I do art. 167, e a averbação prevista no n° 16 do inciso II do art. 167 serão efetuados no cartório onde o imóvel esteja matriculado mediante apresentação de qualquer das vias do contrato, assinado pelas partes e subscrito por duas testemunhas, bastando a coincidência entre o nome de um dos proprietários e o locador."
+III - o registro previsto no n° 3 do inciso I do art. 167, e a averbação prevista no n° 16 do inciso II do art. 167 serão efetuados no cartório onde o imóvel esteja matriculado mediante apresentação de qualquer das vias do contrato, assinado pelas partes e subscrito por duas testemunhas, bastando a coincidência entre o nome de um dos proprietários e o locador."
 
 ###### Art. 82
 
@@ -867,7 +867,7 @@ O art. 3° da Lei n° 8.009, de 29 de março de 1990, passa a vigorar acrescido 
 
 ................................................................................................................
 
-- VII - por obrigação decorrente de fiança concedida em contrato de locação."
+VII - por obrigação decorrente de fiança concedida em contrato de locação."
 
 ###### Art. 83
 

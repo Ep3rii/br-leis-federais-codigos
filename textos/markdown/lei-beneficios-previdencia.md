@@ -10,7 +10,7 @@ fonte: "https://legis.senado.leg.br/norma/550089/publicacao/34619956"
 coletado_em: "2027-01-01"
 artigos: 191
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "e8681825a1746276f6cc8540e0e0c04cd9e44d0363906f3bef39efcfe0c97c14"
+sha256_conteudo: "fc7ddfae4d9971405ed70c85a3c9dd9bdf1df9175d40b7f98dbf9bae4e9c9f09"
 ---
 
 # Lei de Benefícios da Previdência Social
@@ -1259,7 +1259,9 @@ No caso de salário-maternidade pago diretamente pela Previdência Social, o ben
 
 § 3º Os valores recebidos no período de concessão provisória do salário-maternidade não estão sujeitos a repetição, salvo comprovada má-fé. (Artigo acrescido pela Lei nº 15.415, de 25/5/2026)
 
-###### Subseção VII-A - (Vide Lei nº 15.371, de 31/3/2026)
+###### Subseção VII-A
+
+(Vide Lei nº 15.371, de 31/3/2026)
 
 ###### Art. 73-A
 

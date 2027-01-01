@@ -10,7 +10,7 @@ fonte: "https://legis.senado.leg.br/norma/527942/publicacao/39870011"
 coletado_em: "2027-01-01"
 artigos: 433
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "606edd200fe2cec4e3079175ccdb521e85df57163e1c15945d688a261c6be5ea"
+sha256_conteudo: "28abca44030b6137bc3d120249ccb3d9ccc476eb7b3577d862ad2f0f7ae1c129"
 ---
 
 # Código Penal
@@ -25,7 +25,9 @@ O PRESIDENTE DA REPÚBLICA, usando da atribuição que lhe confere o art. 180 da
 
 CÓDIGO PENAL
 
-## PARTE GERAL - (Parte Geral com redação dada pela Lei nº 7.209, de 11/7/1984,
+## PARTE GERAL
+
+(Parte Geral com redação dada pela Lei nº 7.209, de 11/7/1984,
 
 publicada no DOU de 13/7/1984, em vigor 6 meses após a publicação)
 
@@ -1331,7 +1333,9 @@ Perdão judicial
 
 A sentença que conceder perdão judicial não será considerada para efeitos de reincidência. (Artigo com redação dada pela Lei nº 7.209, de 11/7/1984)
 
-## PARTE ESPECIAL - (Canceladas na Parte Especial quaisquer referências a valores de multas, substituindo-se a expressão "multa de" por "multa", de acordo com o art. 2º da Lei nº 7.209, de 11/7/1984, publicada no DOU de 13/7/1984, em vigor 6 meses após a publicação)
+## PARTE ESPECIAL
+
+(Canceladas na Parte Especial quaisquer referências a valores de multas, substituindo-se a expressão "multa de" por "multa", de acordo com o art. 2º da Lei nº 7.209, de 11/7/1984, publicada no DOU de 13/7/1984, em vigor 6 meses após a publicação)
 
 #### TÍTULO I - DOS CRIMES CONTRA A PESSOA
 
@@ -5429,7 +5433,9 @@ Destruir ou inutilizar meios de comunicação ao público, estabelecimentos, ins
 
 Pena - reclusão, de 2 (dois) a 8 (oito) anos. (Artigo acrescido pela Lei nº 14.197, de 1º/9/2021, publicada no DOU de 2/9/2021, em vigor 90 dias após a publicação)
 
-##### CAPÍTULO V - (VETADO na Lei nº 14.197, de 1º/9/2021)
+##### CAPÍTULO V
+
+(VETADO na Lei nº 14.197, de 1º/9/2021)
 
 ##### CAPÍTULO VI - DISPOSIÇÕES COMUNS
 

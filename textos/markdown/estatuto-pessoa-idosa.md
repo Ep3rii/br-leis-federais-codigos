@@ -10,7 +10,7 @@ fonte: "https://legis.senado.leg.br/norma/552617/publicacao/34620865"
 coletado_em: "2027-01-01"
 artigos: 119
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "957d470ed9465f1eb94529ac373032bae2468a8efac6778b8dd1df8db1a7f7ef"
+sha256_conteudo: "feb0d381fbbf1ebad45ce018c27d1fc4cedf241758addab51feaa661763ceefb"
 ---
 
 # Estatuto da Pessoa Idosa
@@ -979,11 +979,11 @@ O Decreto-Lei nº 2.848, de 7 de dezembro de 1940, Código Penal, passa a vigora
 
 ....................................................................................................
 
-- II - ..............................................................................................
+II - ..............................................................................................
 
 ....................................................................................................
 
-  - h) contra criança, maior de 60 (sessenta) anos, enfermo ou mulher grávida;
+h) contra criança, maior de 60 (sessenta) anos, enfermo ou mulher grávida;
 
 ....................................................................................... " (NR)
 
@@ -1003,7 +1003,7 @@ O Decreto-Lei nº 2.848, de 7 de dezembro de 1940, Código Penal, passa a vigora
 
 ....................................................................................................
 
-- III - se a vítima é maior de 60 (sessenta) anos." (NR)
+III - se a vítima é maior de 60 (sessenta) anos." (NR)
 
 "Art. 140. ...................................................................................
 
@@ -1017,7 +1017,7 @@ O Decreto-Lei nº 2.848, de 7 de dezembro de 1940, Código Penal, passa a vigora
 
 ....................................................................................................
 
-- IV - contra pessoa maior de 60 (sessenta) anos ou portadora de deficiência, exceto no caso de injúria.
+IV - contra pessoa maior de 60 (sessenta) anos ou portadora de deficiência, exceto no caso de injúria.
 
 .........................................................................................." (NR)
 
@@ -1027,7 +1027,7 @@ O Decreto-Lei nº 2.848, de 7 de dezembro de 1940, Código Penal, passa a vigora
 
 § 1º .............................................................................................
 
-- I - se a vítima é ascendente, descendente, cônjuge do agente ou maior de 60 (sessenta) anos.
+I - se a vítima é ascendente, descendente, cônjuge do agente ou maior de 60 (sessenta) anos.
 
 ............................................................................................" (NR)
 
@@ -1043,7 +1043,7 @@ O Decreto-Lei nº 2.848, de 7 de dezembro de 1940, Código Penal, passa a vigora
 
 ..................................................................................................
 
-- III - se o crime é praticado contra pessoa com idade igual ou superior a 60 (sessenta) anos." (NR)
+III - se o crime é praticado contra pessoa com idade igual ou superior a 60 (sessenta) anos." (NR)
 
 "Art. 244. Deixar, sem justa causa, de prover a subsistência do cônjuge, ou de filho menor de 18 (dezoito) anos ou inapto para o trabalho, ou de ascendente inválido ou maior de 60 (sessenta) anos, não lhes proporcionando os recursos necessários ou faltando ao pagamento de pensão alimentícia judicialmente acordada, fixada ou majorada; deixar, sem justa causa, de socorrer descendente ou ascendente, gravemente enfermo:
 
@@ -1069,7 +1069,7 @@ O inciso II do § 4º do art. 1º da Lei nº 9.455, de 7 de abril de 1997, passa
 
 § 4º .............................................................................................
 
-- II - se o crime é cometido contra criança, gestante, portador de deficiência, adolescente ou maior de 60 (sessenta) anos;
+II - se o crime é cometido contra criança, gestante, portador de deficiência, adolescente ou maior de 60 (sessenta) anos;
 
 ............................................................................................." (NR)
 
@@ -1081,7 +1081,7 @@ O inciso III do art. 18 da Lei nº 6.368, de 21 de outubro de 1976, passa a vigo
 
 ....................................................................................................
 
-- III - se qualquer deles decorrer de associação ou visar a menores de 21 (vinte e um) anos ou a pessoa com idade igual ou superior a 60 (sessenta) anos ou a quem tenha, por qualquer causa, diminuída ou suprimida a capacidade de discernimento ou de autodeterminação:
+III - se qualquer deles decorrer de associação ou visar a menores de 21 (vinte e um) anos ou a pessoa com idade igual ou superior a 60 (sessenta) anos ou a quem tenha, por qualquer causa, diminuída ou suprimida a capacidade de discernimento ou de autodeterminação:
 
 ............................................................................................" (NR)
 

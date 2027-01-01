@@ -10,7 +10,7 @@ fonte: "https://legis.senado.leg.br/norma/528776/publicacao/34620736"
 coletado_em: "2027-01-01"
 artigos: 828
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "787a5c9e725dbf62ae6d33fbc54df99943e02f67e805608fbecfcc90c983c151"
+sha256_conteudo: "3e90bfa457528ec30335448d3a9caae12ff18c47e6d758b7a209c069d8429d3c"
 ---
 
 # Código de Processo Penal
@@ -6249,4 +6249,6 @@ GETÚLIO VARGAS
 
 Francisco Campos
 
-## ANEXO - (Anexo com redação dada pelo Decreto-Lei nº 3.992, de 30/12/1941)
+## ANEXO
+
+(Anexo com redação dada pelo Decreto-Lei nº 3.992, de 30/12/1941)

@@ -10,7 +10,7 @@ fonte: "https://legis.senado.leg.br/norma/530547/publicacao/37353698"
 coletado_em: "2027-01-01"
 artigos: 937
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "a8270ea405b474299a223d53ff73cbc7067375eebccba85d4c1f4577aba76f72"
+sha256_conteudo: "7333535516eef3fee0b30e7d8e571609c01636b759486776befda3c44e86d6e5"
 ---
 
 # Consolidação das Leis do Trabalho (CLT)
@@ -6330,7 +6330,9 @@ Compete ao Vice-Presidente do Tribunal substituir o Presidente em suas faltas e 
 
 Parágrafo único. Na ausência do Presidente e do Vice-Presidente, será o Tribunal presidido pelo juiz togado mais antigo, ou pelo mais idoso quando igual a antigüidade. (Parágrafo único acrescido pelo Decreto-Lei nº 8.737, de 19/1/1946, com redação dada pela Lei nº 2.244, de 23/6/1954)
 
-###### Seção VIII - (Revogada pela Lei nº 14.824, de 20/3/2024)
+###### Seção VIII
+
+(Revogada pela Lei nº 14.824, de 20/3/2024)
 
 ###### Art. 709
 

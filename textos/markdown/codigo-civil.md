@@ -10,7 +10,7 @@ fonte: "https://legis.senado.leg.br/norma/552282/publicacao/34620807"
 coletado_em: "2027-01-01"
 artigos: 2030
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "deb93bc7d3abe5c39486baac1c8e56bd81d21fd8162e3e71afecb89f1bbe9a6b"
+sha256_conteudo: "6b99429fe2c1e95b9b2c1d6b9a91203d6a2f54c244e798f332e2998c9086b8f5"
 ---
 
 # Código Civil
@@ -5311,7 +5311,9 @@ Além de no Registro Civil, serão arquivados e averbados, no Registro Público 
 
 A sentença que decretar ou homologar a separação judicial do empresário e o ato de reconciliação não podem ser opostos a terceiros, antes de arquivados e averbados no Registro Público de Empresas Mercantis.
 
-#### TÍTULO I-A - (Título acrescido pela Lei nº 12.441, de 11/7/2011, e revogado pela Medida Provisória nº 1.085, de 27/12/2021, convertida na Lei nº 14.382, de 27/6/2022)
+#### TÍTULO I-A
+
+(Título acrescido pela Lei nº 12.441, de 11/7/2011, e revogado pela Medida Provisória nº 1.085, de 27/12/2021, convertida na Lei nº 14.382, de 27/6/2022)
 
 ###### Art. 980-A
 
