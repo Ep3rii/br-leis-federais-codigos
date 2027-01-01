@@ -1,2 +1,3 @@
 titulo = "Leis Federais e Códigos do Brasil"
 resumo = "Constituição, códigos e principais leis federais, com texto completo em Markdown e um artigo por linha em JSONL."
+organizar = true
