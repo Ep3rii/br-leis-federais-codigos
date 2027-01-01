@@ -8,9 +8,9 @@ data_ato: "2002-01-10"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/552282/publicacao/34620807"
 coletado_em: "2027-01-01"
-trechos_jsonl: 2051
+trechos_jsonl: 2052
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "189d2cf91e23e132bbefb2572a221c04caa91f40dcecf0eaba45025a31aab7dc"
+sha256_conteudo: "0732ed83cce55490f61e40032e1dd4bb68e9ab34869e9528352fcb9f1c37958b"
 ---
 
 # Código Civil
@@ -10137,7 +10137,9 @@ Extingue-se o poder familiar:
 
 - V - por decisão judicial, na forma do artigo 1.638.
 
-Art 1.636. O pai ou a mãe que contrai novas núpcias, ou estabelece união estável, não perde, quanto aos filhos do relacionamento anterior, os direitos ao poder familiar, exercendo-os sem qualquer interferência do novo cônjuge ou companheiro.
+###### Art. 1.636
+
+O pai ou a mãe que contrai novas núpcias, ou estabelece união estável, não perde, quanto aos filhos do relacionamento anterior, os direitos ao poder familiar, exercendo-os sem qualquer interferência do novo cônjuge ou companheiro.
 
 Parágrafo único. Igual preceito ao estabelecido neste artigo aplica-se ao pai ou à mãe solteiros que casarem ou estabelecerem união estável.
 

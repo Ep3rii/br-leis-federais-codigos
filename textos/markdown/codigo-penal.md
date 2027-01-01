@@ -8,9 +8,9 @@ data_ato: "1940-12-07"
 versao_texto: "compilada"
 fonte: "https://legis.senado.leg.br/norma/527942/publicacao/39870011"
 coletado_em: "2027-01-01"
-trechos_jsonl: 510
+trechos_jsonl: 511
 redacoes_revogadas_omitidas: 0
-sha256_conteudo: "2c8beb12f3a53483cf322cc16d43342ff0c77c4543e3f96a564ffc4c7249395c"
+sha256_conteudo: "584cf7bff064448be89d5299c05f11b8667d488ad8d47de0edebd007c053d26b"
 ---
 
 # Código Penal
@@ -2923,7 +2923,9 @@ Concorrência desleal
 
 Atentado contra a liberdade de trabalho
 
-Art. l97. Constranger alguém, mediante violência ou grave ameaça:
+###### Art. 197
+
+Constranger alguém, mediante violência ou grave ameaça:
 
 - I - a exercer ou não exercer arte, ofício, profissão ou indústria, ou a trabalhar ou não trabalhar durante certo período ou em determinados dias:
 
